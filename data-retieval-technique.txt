@@ -1,0 +1,7 @@
+README.md
+data-retrieval-techniques/
+│
+├── README.md
+├── data_retrieval_basics.py
+└── sample_data/
+    └── sample.csv
